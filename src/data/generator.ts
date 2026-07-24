@@ -24,7 +24,7 @@ function mulberry32(seed: number) {
   }
 }
 
-const rand = mulberry32(20260723)
+let rand = mulberry32(20260723)
 const pick = <T,>(arr: readonly T[]): T => arr[Math.floor(rand() * arr.length)]
 const chance = (p: number) => rand() < p
 
@@ -58,6 +58,7 @@ function isoDay(offsetDays: number): string {
 }
 
 export function generateVolume() {
+  rand = mulberry32(20260723) // reset so every call (and StrictMode remount) yields identical data
   const returns: TaxReturn[] = []
   const documents: TaxDocument[] = []
   const tasks: Task[] = []
