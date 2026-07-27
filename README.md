@@ -4,6 +4,7 @@ A clickable prototype for an AI-powered client + CPA tax platform, built from sc
 AI Engineer case study. It covers all ten challenges in **one coherent app**, not ten separate demos.
 
 **Live demo:** https://vijayvanapalli96.github.io/ai-tax-platform/
+**Video walkthrough:** [walkthrough.mp4](https://github.com/vijayvanapalli96/ai-tax-platform/blob/main/walkthrough.mp4) (plays in the browser)
 
 Use the avatar menu (top right) to switch between the six roles — start as **Dana (preparer)** for
 the CPA dashboard, then **Sam (client)** for the first-run experience. The best single demo path:
